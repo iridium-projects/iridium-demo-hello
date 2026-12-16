@@ -9,4 +9,4 @@ iridium:
   openapi:
     path: /api-docs
     title: Hello API
-    version: 1.0.0
+    version: 27.0.0
