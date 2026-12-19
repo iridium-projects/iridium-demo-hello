@@ -2,7 +2,8 @@ package cc.asylum.iridium.demo.hello;
 
 import cc.asylum.iridium.config.Value;
 import cc.asylum.iridium.core.component.Component;
-import cc.asylum.iridium.core.hook.OnShutdown;
+import cc.asylum.iridium.event.ShutdownEvent;
+import cc.asylum.iridium.event.Subscribe;
 
 /**
  * Example component that builds greeting messages from configuration.
@@ -38,9 +39,11 @@ public final class GreetingService {
 
   /**
    * Logs a farewell message when the application shuts down.
+   *
+   * @param event the shutdown event
    */
-  @OnShutdown
-  public void stop() {
+  @Subscribe
+  public void onShutdown(final ShutdownEvent event) {
     System.out.println("Goodbye!");
   }
 }
