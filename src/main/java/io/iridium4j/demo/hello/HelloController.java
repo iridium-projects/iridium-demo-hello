@@ -1,13 +1,13 @@
-package cc.asylum.iridium.demo.hello;
+package io.iridium4j.demo.hello;
 
-import cc.asylum.iridium.validation.Valid;
-import cc.asylum.iridium.web.controller.RestController;
-import cc.asylum.iridium.web.controller.mapping.GET;
-import cc.asylum.iridium.web.controller.mapping.POST;
-import cc.asylum.iridium.web.controller.parameter.PathVariable;
-import cc.asylum.iridium.web.controller.parameter.RequestBody;
-import cc.asylum.iridium.web.controller.parameter.RequestParam;
-import cc.asylum.iridium.web.response.Response;
+import io.iridium4j.validation.Valid;
+import io.iridium4j.web.controller.RestController;
+import io.iridium4j.web.controller.mapping.GET;
+import io.iridium4j.web.controller.mapping.POST;
+import io.iridium4j.web.controller.parameter.PathVariable;
+import io.iridium4j.web.controller.parameter.RequestBody;
+import io.iridium4j.web.controller.parameter.RequestParam;
+import io.iridium4j.web.response.Response;
 
 /**
  * Example REST controller demonstrating query, path and body parameters.

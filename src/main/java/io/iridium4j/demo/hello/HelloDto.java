@@ -1,9 +1,9 @@
-package cc.asylum.iridium.demo.hello;
+package io.iridium4j.demo.hello;
 
-import cc.asylum.iridium.serialization.Serializable;
-import cc.asylum.iridium.validation.annotation.Email;
-import cc.asylum.iridium.validation.annotation.EscapeHtml;
-import cc.asylum.iridium.validation.annotation.NotBlank;
+import io.iridium4j.serialization.Serializable;
+import io.iridium4j.validation.annotation.Email;
+import io.iridium4j.validation.annotation.EscapeHtml;
+import io.iridium4j.validation.annotation.NotBlank;
 
 /**
  * Example serializable request payload with validation annotations.

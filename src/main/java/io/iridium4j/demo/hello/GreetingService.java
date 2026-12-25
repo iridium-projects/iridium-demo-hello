@@ -1,9 +1,9 @@
-package cc.asylum.iridium.demo.hello;
+package io.iridium4j.demo.hello;
 
-import cc.asylum.iridium.config.Value;
-import cc.asylum.iridium.core.component.Component;
-import cc.asylum.iridium.event.ShutdownEvent;
-import cc.asylum.iridium.event.Subscribe;
+import io.iridium4j.config.Value;
+import io.iridium4j.core.component.Component;
+import io.iridium4j.event.ShutdownEvent;
+import io.iridium4j.event.Subscribe;
 
 /**
  * Example component that builds greeting messages from configuration.

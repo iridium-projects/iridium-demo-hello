@@ -1,10 +1,10 @@
 plugins {
-    id("cc.asylum.iridium") version "27.0.0"
+    id("io.iridium4j") version "27.0.0"
 }
 
-group = "cc.asylum.iridium.demo.hello"
+group = "io.iridium4j.demo.hello"
 version = "27.0.0"
 
 dependencies {
-    implementation("cc.asylum:iridium-openapi")
+    implementation("io.iridium4j:iridium-openapi")
 }

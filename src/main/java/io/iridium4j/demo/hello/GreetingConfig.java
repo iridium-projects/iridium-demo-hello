@@ -1,6 +1,6 @@
-package cc.asylum.iridium.demo.hello;
+package io.iridium4j.demo.hello;
 
-import cc.asylum.iridium.config.ConfigurationProperties;
+import io.iridium4j.config.ConfigurationProperties;
 
 /**
  * Configuration properties bound from the {@code greeting} namespace.
